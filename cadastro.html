@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/cadastro.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="img/logo-bella2.png">
+    <title>Cadastro - Bella Pizza</title>
+</head>
+
+<body>
+    <header>
+        <link rel="stylesheet" href="css/cabeçalho.css" type="text/css">
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="img/logo-bella2.png" alt="Logo Bella Pizza">
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="index.html">Início</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="container">
+        <form id="cadastro_formulario">
+            <div id="formulario_header">
+                <h1>Cadastro</h1>
+            </div>
+            <div id="social_media">
+                <a href="https://accounts.google.com">
+                    <img src="img/google.png" alt="Logo do Google">
+                </a>
+                <a href="https://www.instagram.com">
+                    <img src="img/instagram.png" alt="Logo do Instagram">
+                </a>
+                <a href="https://x.com">
+                    <img src="img/twitter.png" alt="Logo do Twitter">
+                </a>
+            </div>
+            <div id="inputs">
+
+                <div class="input-box">
+                    <label for="name">Nome completo</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                </div>
+                <div class="input-box">
+                    <label for="email">E-mail</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="input-box">
+                    <label for="password">Senha</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-key"></i>
+                        <input type="password" id="password" name="password" required>
+                        <i id="togglePassword" class="fa-regular fa-eye-slash"></i>
+                    </div>
+                </div>
+                <div class="input-box">
+                    <label for="confirmPassword">Confirme a Senha</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-key"></i>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        <i id="toggleConfirmPassword" class="fa-regular fa-eye-slash"></i>
+                    </div>
+                </div>
+                <div class="input-box">
+                    <label for="phone">Número de contato</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-phone"></i>
+                        <input type="tel" id="phone" name="phone" required pattern="[0-9]*"
+                            title="Apenas números são permitidos">
+                    </div>
+                </div>
+                <label>Gênero :</label>
+                <label>
+                    Feminino <input type="radio" name="genero" value="feminino" required>
+                </label>
+                <label>
+                    Masculino <input type="radio" name="genero" value="masculino">
+                </label>
+                <label>
+                    Outro <input type="radio" name="genero" value="outro">
+                </label>
+                <div id="outroGeneroContainer">
+                    <label for="outroGenero">Especifique</label>
+                    <input type="text" id="outroGenero" name="outroGenero" placeholder="Digite seu gênero">
+                </div>
+
+                <div>
+                    <label for="dataNascimento">Data de Nascimento</label>
+                    <input type="date" id="dataNascimento" name="dataNascimento" required>
+                </div>
+                <div>
+                    <div class="input-box">
+                        <label for="promocao"> *Informe sua data de nascimento para desconto de 20% no dia aniversário.
+                    </div>
+                    <br>
+                </div>
+                <button type="submit" a href="index.html" id="login_button">Cadastrar</button>
+        </form>
+    </main>
+    <footer>
+        <link rel="stylesheet" href="css/rodape.css" type="text/css">
+        <div class="container">
+          <p>©2020 Bella Pizza</p>
+          <a href="https://wa.me/5521981091223?text=Olá, eu gostaria de pedir uma pizza" target="_blank">
+            <img src="img/whatsapp-logo.png" alt="Whatsapp">
+          </a>
+          <a href="https://www.instagram.com/gabslvc_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+            <img src="img/instagram-logo.png" alt="instagram">
+          </a>
+          </div>
+      </footer>
+    <script src="javascript/scriptc.js"></script>
+</body>
+
+</html>

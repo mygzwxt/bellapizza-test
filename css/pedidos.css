@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+  }
+  
+  h1, h3 {
+    font-weight: bold;
+  }
+  
+  .display-5 {
+    font-size: 2.5rem;
+    color: #d22;
+  }
+  
+  .list-group-item {
+    font-size: 1rem;
+    color: #600;
+  }
+  
+  #aniversariante {
+      margin: 10px 0;
+  }

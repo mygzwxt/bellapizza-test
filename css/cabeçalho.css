@@ -1,0 +1,80 @@
+:root {
+
+    --cor1: #fa302e;
+    --cor2: #f8ad52;
+    --cor3: #fbd599;
+    --cor4: #303030;
+    --cor5: #000000;
+    --cor6: #ffffff;
+    --cor7: #ecd5b1;
+    --cor8: #43291e;
+    --cor9: #330000;
+    --cor10: #c4c4c4;
+    --cor11: #2ab640;
+  }
+
+header {
+  background-color: var(--cor9);
+  margin: 0px;
+  height: 210px;
+  width: 100%;
+  margin-top: 0%;
+}
+
+.header-logo {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.header-logo img {
+  height: 100px;
+  width: auto;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 35px;
+  margin-top: 10px;
+}
+
+header nav {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  text-align: center;
+  text-decoration: none;
+}
+
+header nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+header nav ul li {
+  margin: 0 35px;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.15s;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: var(--cor7);
+}
+
+header nav ul li:hover {
+  transform: scale(1.2);
+}
+
+.header-redes {
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  margin: 0 auto;
+}
+
+.header-redes img {
+  height: 30px;
+  width: auto;
+}

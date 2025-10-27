@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400&display=swap');
+
+:root {
+    --color-red-50: #fa302e;
+    --color-orange-100: #f8ad52;
+    --color-yellow-200: #fbd599;
+    --color-light-50: #f8fafc;
+    --color-dark-50: #797984;
+    --color-dark-100: #3a312e;
+    --color-dark-900: #000;
+    --color-gradient: linear-gradient(90deg, var(--color-red-50), var(--color-orange-100), var(--color-yellow-200));
+}
+
+* {
+    font-family: 'Poppins', 'sans-serif';
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    min-height: 100vh;
+    /* Usar min-height para que o container siga o conteúdo */
+    width: 100%;
+    background-color: #500101;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#cadastro_formulario {
+    background-color: var(--color-light-50);
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    gap: 30px;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.336);
+    height: fit-content;
+}
+
+#formulario_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#formulario_header h1 {
+    font-size: 40px;
+    position: relative;
+}
+
+#social_media {
+    display: flex;
+    justify-content: space-around;
+}
+
+#social_media img {
+    width: 35px;
+    transition: transform 0.15s;
+}
+
+#social_media img:hover {
+    transform: scale(1.2);
+}
+
+#inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-box label {
+    font-size: 14px;
+    color: var(--color-dark-50);
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 3px;
+    cursor: text;
+    border-bottom: 1px solid var(--color-red-50);
+    position: relative;
+    /* Para posicionar corretamente o ícone de olho */
+}
+
+.input-field i {
+    font-size: 18px;
+    color: var(--color-dark-900);
+}
+
+.input-field input {
+    border: none;
+    background-color: transparent;
+    width: 240px;
+    font-size: 18px;
+    padding: 0px 5px;
+}
+
+.input-field input:focus {
+    outline: none;
+}
+
+.input-field #togglePassword,
+.input-field #toggleConfirmPassword {
+    cursor: pointer;
+    position: absolute;
+    /* Para posicionar o ícone dentro do campo */
+    right: 0;
+    /* Alinha o ícone à direita */
+}
+
+#login_button {
+    border: none;
+    background:  #330000;
+    color: #ecd5b1;
+    padding: 7px;
+    font-size: 18px;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.15s
+}
+
+#login_button:hover {
+    transform: scale(1.05);
+}
+
+#outroGeneroContainer {
+    display: none;
+    /* Inicialmente oculto */
+}
+
+#outroGeneroContainer {
+    margin: 10px 0;
+    /* Espaço entre os elementos */
+}
+
+#outroGenero {
+    border: none;
+    /* Remove a borda padrão */
+    border-bottom: 2px solid #f8ad52;
+    /* Borda inferior laranja */
+    outline: none;
+    /* Remove o contorno ao clicar */
+    padding: 5px;
+    /* Espaçamento interno */
+    width: 100%;
+    /* Largura total do contêiner */
+}
+
+#outroGenero::placeholder {
+    color: gray;
+    /* Cor do texto do placeholder */
+}
+
+#enderecoContainer {
+    margin: 10px 0;
+    /* Espaço entre os elementos */
+}
+
+#endereco {
+    border: none;
+    border-bottom: 2px solid #fbd599;
+    outline: none;
+    /* Remove o contorno ao clicar */
+    padding: 5px;
+    /* Espaçamento interno */
+    width: 100%;
+    /* Largura total do contêiner */
+}
+
+#endereco::placeholder {
+    color: gray;
+    /* Cor do texto do placeholder */
+}

@@ -1,0 +1,145 @@
+* {
+    border: 0;
+    padding: 0;
+    margin: 0
+  }
+  
+  #navegação {
+    text-align: right;
+    padding-right: 5px;
+    word-spacing: 10px;
+    font-size: 16px;
+  }
+
+  body{
+    background-color: #500101;
+  }
+  
+  .section-1 {
+    margin: 0 auto;
+    text-align: center;
+    width: 90%;
+    height: 160%;
+    border-radius: 12px;
+    color: white;
+  }
+  
+  .h2-section-1 {
+    font-family: arial;
+    font-size: 25px;
+    padding-top: 27px;
+  }
+  
+  .p1 {
+    padding-top: 13px;
+    font-family: arial;
+    font-size: 12px;
+  }
+  
+  #section-grid {
+    padding: 10px;
+    height: 10%;
+    padding-bottom: 20px;
+  }
+  
+  .section-2 {
+    margin: 0 auto;
+    width: 40%;
+    max-width: 100%;
+    height: 180px;
+    border-radius: 12px;
+    text-align: center;
+  }
+  
+  .grid {
+    background-color: none;
+    display: grid;
+    height: 70%;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-column-gap: 10px;
+    max-width: 70%;
+    margin: 0 auto;
+    padding: 5px;
+  }
+  
+  .sub-grid {
+    margin: 0 auto;
+    padding: 20%;
+    background-color: white;
+    border-radius: 25px;
+  }
+  
+  .img-pizza {
+    max-width: 100%;
+  }
+  
+  .h2-cardapio {
+    font-family: arial;
+    font-size: 28px;
+    color: white;
+  }
+  
+  .h2-sub-grid {
+    font-family: arial;
+    font-size: 20px;
+    color: #f8ad52;
+    padding-bottom: 5px;
+    padding-top: 5px;
+  }
+  
+  .p-preços {
+    font-family: arial;
+    font-size: 20px;
+    font-weight: bold;
+    color: #f8ad52;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+  
+  .botao-acao {
+    width: 70%;
+    background-color: #f8ad52;
+    cursor: pointer;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    padding-top: 5px;
+  }
+  
+  .link-cabeçalho {
+    font-weight: bold;
+    font-family: arial;
+  }
+  
+  .botao-acao:hover {
+    color: red;
+    transition: all ease-in-out 3ms;
+  }
+  
+  .botao-whatsapp {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 25px;
+    background-color: green;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    z-index: 1000;
+    box-shadow: 2px 2px 5px green;
+  }
+  
+  .fa-whatsapp {
+    margin-top: 15px;
+    color: white;
+  }
+  
+  .h3-aviso{
+    margin-top: 35px;
+    background-color: #f8ad52;
+    border-radius: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3a312e;
+  }

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Pizza</title>
+    <!-- Link para o Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <!-- Link para CSS personalizado -->
+    <link rel="stylesheet" href="css/pedidos.css">
+</head>
+<header>
+    <link rel="stylesheet" href="css/cabeçalho.css" type="text/css">
+    <div class="header-logo">
+        <a href="index.html">
+            <img src="img/logo-bella2.png" alt="Logo Bella Pizza">
+        </div>
+    </a>
+    <nav>
+        <ul>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+    </nav>
+</header>
+<body class="bg-light text-dark">
+    <div class="container mt-5">
+        <div class="text-center mb-4">
+            <h1 class="text-danger">Bella Pizza</h1>
+            <p class="text-muted">Faça seu pedido e acompanhe o tempo de preparo!</p>
+        </div>
+
+        <!-- Cadastro de Pedido -->
+        <form id="orderForm" class="p-4 bg-white rounded shadow-lg">
+            <h3 class="text-danger">Informações para Entrega da Pizza</h3>
+            <div class="mb-3">
+                <label for="cep" class="form-label">CEP</label>
+                <input type="text" class="form-control" id="cep" required>
+            </div>
+            <div class="mb-3">
+                <label for="endereco" class="form-label">Endereço</label>
+                <input type="text" class="form-control" id="endereco" required>
+            </div>
+            <div class="mb-3">
+                <label for="Numero" class="form-label">Número</label>
+                <input type="text" class="form-control" id="numero" required>
+            </div>
+            <div class="mb-3">
+                <label for="complemento" class="form-label">Complemento</label>
+                <input type="text" class="form-control" id="complemento" required>
+          </div>
+          <!-- Escolha de Retirada ou Entrega em Domicilio -->
+            <section class="delivery-option">
+                <h2>Escolha a Opção de Retirada na Pizzaria ou Entrega em Domicilio</h2>
+                <label><input type="radio" name="entrega" value="Retirada" onchange="toggleEndereco(false)"> Retirar na Pizzaria(Tijuca)</label>
+                <label><input type="radio" name="entrega" value="Retirada" onchange="toggleEndereco(false)">Retirar na Pizzaria(Meier)</label>
+                 <label><input type="radio"name="entrega" value="Retirada" onchange="toggleEndereco(false)"> Retirar na Pizzaria(Copacabana)</label>             
+                <label><input type="radio" name="entrega" value="Entrega" onchange="toggleEndereco(true)"> Entrega em Domicilio</label>
+            </section>
+            <!-- Pedidos Feitos -->
+            <h3 class="text-danger">Pedidos Feitos</h3>
+            <div class="mb-3">
+                <div class="pizza-item">
+                        <input type="checkbox" id="pizza-mussarela" value="26" onchange="atualizarPedido()">
+                        <label for="pizza-mussarela">Pizza Mussarela - R$26,00</label>
+                    </div>
+                    <div class="pizza-item">
+                        <input type="checkbox" id="pizza-calabresa" value="25" onchange="atualizarPedido()">
+                        <label for="pizza-calabresa">Pizza Calabresa - R$25,00</label>
+                    </div>
+                    <div class="pizza-item">
+                        <input type="checkbox" id="pizza-camarao com Catupiry" value="27" onchange="atualizarPedido()">
+                        <label for="pizza-camarao com Catupiry">Pizza Camarão com Catupiry - R$27,00</label>
+                    </div>
+            <div class="pizza-item">
+                <input type="checkbox" id="pizza-portuguesa" value="25" onchange="atualizarPedido()">
+                <label for="pizza-portuguesa">Pizza Portuguesa - R$25,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Bacon com Ovos" value="25" onchange="atualizarPedido()">
+                    <label for="pizza-de Bacon com Ovos">Pizza de Bacon com Ovos - R$25,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Frango com Catupiry" value="25" onchange="atualizarPedido()">
+                    <label for="pizza-de Frango com Catupiry">Pizza de Frango com Catupiry- R$25,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Marguerita" value="25" onchange="atualizarPedido()">
+                    <label for="pizza-de Marguerita">Pizza de Marguerita- R$25,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Quatro Queijos" value="25" onchange="atualizarPedido()">
+                    <label for="pizza-Quatro Queijos">Pizza Quatro Queijos- R$25,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Strogonoff" value="45" onchange="atualizarPedido()">
+                    <label for="pizza-de Strogonoff">Pizza de Strogonoff - R$45,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Tres Porquinhos" value="50" onchange="atualizarPedido()">
+                    <label for="pizza-Tres Porquinhos">Pizza três Porquinhos- R$50,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Vegana" value="32" onchange="atualizarPedido()">
+                    <label for="pizza-Vegana">Pizza Vegana- R$32,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Parmegiana" value="40" onchange="atualizarPedido()">
+                    <label for="pizza-Parmegiana">Pizza Parmegiana- R$40,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Carne Seca com Catupiry" value="55" onchange="atualizarPedido()">
+                    <label for="pizza-de Carne Seca com Catupiry">Pizza de Carne Seca com Catupiry- R$55,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Calabresa com Catupiry" value="55" onchange="atualizarPedido()">
+                    <label for="pizza-de Calabresa com Catupiry">Pizza de Calabresa com Catupiry- R$55,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Oito Queijos" value="57" onchange="atualizarPedido()">
+                    <label for="pizza-Oito Queijos">Pizza Oito Queijos- R$57,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Carne de Panela" value="50" onchange="atualizarPedido()">
+                    <label for="pizza-Carne de Panela">Pizza Carne de Panela- R$50,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Abacaxi Caramelisado" value="60" onchange="atualizarPedido()">
+                    <label for="pizza-de Abacaxi Caramelisado">Pizza de Abacaxi Caramelisado- R$60,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Chocolate com Morango" value="67" onchange="atualizarPedido()">
+                    <label for="pizza-de Chocolate com Morango">Pizza de Chocolate com Morango- R$67,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Banana Nevada" value="65" onchange="atualizarPedido()">
+                    <label for="pizza-Banana Nevada">Pizza Banana Nevada- R$65,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Brownie" value="67" onchange="atualizarPedido()">
+                    <label for="pizza-de Brownie">Pizza de Brownie- R$67,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de Oreo" value="70" onchange="atualizarPedido()">
+                    <label for="pizza-de Oreo">Pizza de Oreo- R$70,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-de M&MS" value="72" onchange="atualizarPedido()">
+                    <label for="pizza-de M&MS">Pizza de M&MS- R$72,00</label>
+                </div>
+                <div class="pizza-item">
+                    <input type="checkbox" id="pizza-Banoff" value="64" onchange="atualizarPedido()">
+                    <label for="pizza-Banoff">Pizza Banoff- R$64,00</label>
+                <div class="pizza-item">
+                        <input type="checkbox" id="pizza-Romeu e Julieta" value="65" onchange="atualizarPedido()">
+                        <label for="pizza-Romeu e Julieta">Pizza Romeu e Julieta- R$65,00</label>
+                    </div>
+                </div>
+                <textarea class="form-control mt-2"
+id="instrução especial"
+                    placeholder= "Instrução especial"></textarea>
+                <!-- Total -->
+                <div class="total">
+                            <h2>Valor Total da Pizza: <span id="valorTotal">R$0,00</span></h2>
+                        </div>
+                    </section>
+                    </select>
+                </div>
+                <!-- Campo para Código de Desconto -->
+                <label for="cupom">Cupom de Desconto:</label>
+                <input type="text" id="cupom" placeholder="Digite seu cupom" onchange="calcularTotal()">
+
+                <h2>Promoção Aniversariante</h2>
+                <label for="aniversariante">Hoje é seu aniversário?</label>
+                <input type="checkbox" id="aniversariante">
+
+               <!-- Formas de Pagamento -->
+            <section class="payment-method">
+                <h2>Forma de Pagamento</h2>
+                <select id="formaPagamento">
+                    <option value="Pix">Pix</option>
+                    <option value="Cartão de Crédito">Cartão de Crédito</option>
+                    <option value="Cartão de Débito">Cartão de Débito</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                </select>
+            </section>
+            <div class="mb-3">
+                <label for="time" class="form-label">Minutos para o Preparo da Pizza</label>
+                <input type="number" class="form-control" id="time" min="00" max="59" required>
+            </div>
+            <button type="submit" class="btn btn-danger w-100">Enviar Pedido</button>
+        </form>
+
+        <!-- Display do Tempo de Preparo -->
+        <div class="my-4 p-4 bg-white rounded shadow-lg text-center">
+            <h3 class="text-danger">Tempo Estimado de Preparo da Pizza</h3>
+            <div id="timeDisplay" class="display-5">00:00</div>
+        </div>
+
+        <!-- Histórico de Pedidos -->
+        <div class="my-4 p-4 bg-white rounded shadow-lg">
+            <h3 class="text-danger text-center">Histórico de Pedidos Feitos</h3>
+            <ul id="orderHistory" class="list-group list-group-flush"></ul>
+        </div>
+    </div>
+    <footer>
+        <link rel="stylesheet" href="css/rodape.css" type="text/css">
+        <div class="container">
+          <p>©2020 Bella Pizza</p>
+          <a href="https://wa.me/5521981091223?text=Olá, eu gostaria de pedir uma pizza" target="_blank">
+            <img src="img/whatsapp-logo.png" alt="Whatsapp">
+          </a>
+          <a href="https://www.instagram.com/gabslvc_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+            <img src="img/instagram-logo.png" alt="instagram">
+          </a>
+          </div>
+      </footer>
+
+    <!-- Link para JavaScript do Bootstrap -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript/scriptp.js"></script>
+</body>
+</html>
